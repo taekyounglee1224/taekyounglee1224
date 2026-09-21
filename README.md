@@ -197,8 +197,9 @@
 ---
 ### Extracurricluar Activites & Internships 📝
 
+- Find-A (Financial Data Analysis Club) 12th Generation (26.02 ~ )
 - Korea Advanced Institue of Science and Technology(KAIST) FE Lab Internship (25.01 ~ 25.02)
-- BITAmin(Big Data Club) Academy 12th Generation (23.08 ~ 24.06)
+- BITAmin(Big Data Club) 12th Generation (23.08 ~ 24.06)
 - Kyung-Hee University AIMS LAB Undergraduate Researcher (24.01 ~ 24.12)
 
 
