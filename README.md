@@ -6,10 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:leetk1224@korea.ac.kr"><img alt="Email: leetk1224@korea.ac.kr" src="https://img.shields.io/badge/Email-leetk1224%40korea.ac.kr-2B4C7E?style=flat-square&labelColor=1B3254"></a>
-  <a href="mailto:leetk011224@gmail.com"><img alt="Gmail: leetk011224@gmail.com" src="https://img.shields.io/badge/Gmail-leetk011224%40gmail.com-2B4C7E?style=flat-square&logo=gmail&logoColor=white&labelColor=1B3254"></a>
-  <a href="https://github.com/taekyounglee1224"><img alt="GitHub: taekyounglee1224" src="https://img.shields.io/badge/GitHub-taekyounglee1224-2B4C7E?style=flat-square&logo=github&logoColor=white&labelColor=1B3254"></a>
-  <a href="https://taekyounglee1224.tistory.com/"><img alt="Tistory: Study Blog" src="https://img.shields.io/badge/Tistory-Study%20Blog-D9622B?style=flat-square&logo=tistory&logoColor=white&labelColor=A8451A"></a>
+  <a href="mailto:leetk1224@korea.ac.kr"><img alt="Email: leetk1224@korea.ac.kr" src="badges/email.svg" width="260" height="28"></a>
+  <a href="mailto:leetk011224@gmail.com"><img alt="Gmail: leetk011224@gmail.com" src="badges/gmail.svg" width="260" height="28"></a>
+  <br>
+  <a href="https://github.com/taekyounglee1224"><img alt="GitHub: taekyounglee1224" src="badges/github.svg" width="260" height="28"></a>
+  <a href="https://taekyounglee1224.tistory.com/"><img alt="Tistory: Study Blog" src="badges/tistory.svg" width="260" height="28"></a>
 </p>
 
 ### About Me 👋
