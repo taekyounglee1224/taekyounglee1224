@@ -61,6 +61,7 @@ Portfolio Optimization · Quantitative Finance · AI in Finance · Financial Mar
 
 | Date | Award | Ranking |
 | :-- | :-- | :-- |
+| 2026.05 | Korean Data and Information Science Society (KDISS) 2026 Spring Conference: Student Paper Presentation Competition | 🏅 Encouragement Award |
 | 2025.12 | Kyung Hee University 2025 Fall Academic Conference | 🥈 2nd Place |
 | 2024.12 | NH Investment Securities Big Data Competition | 🎖 4th Place |
 | 2024.07 | Employment and Labor Open Data Use Competition | 🥉 3rd Place |
