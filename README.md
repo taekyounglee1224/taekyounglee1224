@@ -74,7 +74,7 @@ Portfolio Optimization · Quantitative Finance · AI in Finance · Financial Mar
 | :-- | :-- | :-- |
 | 26.02 ~ | **Find-A** (Financial Data Analysis Club), 12th Generation | Projects on financial engineering and portfolio optimization |
 | 25.01 ~ 25.02 | **KAIST Financial Engineering Lab**, Research Intern | Applied machine learning and AI to financial analysis |
-| 24.01 ~ 24.12 | **Kyung Hee University AIMS LAB**, Undergraduate Researcher | |
+| 24.01 ~ 24.12 | **Kyung Hee University AIMS LAB** | Undergraduate Researcher |
 | 23.08 ~ 24.06 | **BITAmin** (Big Data Joint Club), 12th Generation | Team studies and projects on machine learning, deep learning, and time-series forecasting |
 
 ### Self-Studies 💻
