@@ -76,7 +76,3 @@ Portfolio Optimization · Quantitative Finance · AI in Finance · Financial Mar
 | 25.01 ~ 25.02 | **KAIST Financial Engineering Lab**, Research Intern | Applied machine learning and AI to financial analysis |
 | 24.01 ~ 24.12 | **Kyung Hee University AIMS LAB** | Undergraduate Researcher |
 | 23.08 ~ 24.06 | **BITAmin** (Big Data Joint Club), 12th Generation | Team studies and projects on machine learning, deep learning, and time-series forecasting |
-
-### Self-Studies 💻
-
-[Quant-Finance](https://taekyounglee1224.tistory.com/category/%EA%B8%88%EC%9C%B5%E2%80%A2%EA%B2%BD%EC%A0%9C/%ED%80%80%ED%8A%B8) · [Linear Algebra](https://taekyounglee1224.tistory.com/category/%EC%88%98%ED%95%99/%EC%84%A0%ED%98%95%EB%8C%80%EC%88%98) · [Machine Learning](https://github.com/taekyounglee1224/Bitamin_ML) · [PyTorch Deep Learning](https://github.com/taekyounglee1224/Pytorch_DL) · [Data Structure & Algorithm](https://github.com/taekyounglee1224/DS_ALGO)
