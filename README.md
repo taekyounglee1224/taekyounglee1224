@@ -37,8 +37,8 @@ Portfolio Optimization · Quantitative Finance · AI in Finance · Financial Mar
 
 | Date | Title | Status | Code |
 | :-- | :-- | :-- | :-- |
+| 26.12 | End-to-End Portfolio Optimization under Drawdown Constraints via Decision-Focused Learning | Published in [*Finance Research Letters*](https://www.sciencedirect.com/science/article/abs/pii/S1544612326017502) | [Code](https://github.com/taekyounglee1224/cvxpy-portfolio-lab) |
 | 26.09 | LLM-driven Dynamic Risk Budgeting Strategy for Portfolio Investing | Published in [*Applied Intelligence*](https://link.springer.com/article/10.1007/s10489-026-07501-w) | Private |
-| 26.03 ~ | End-to-End Portfolio Optimization under Drawdown Constraints via Decision-Focused Learning | Published in [*Finance Research Letters*](https://www.sciencedirect.com/science/article/abs/pii/S1544612326017502) | [Code](https://github.com/taekyounglee1224/cvxpy-portfolio-lab) |
 | 25.08 | Graph Neural Approaches for Data-Efficient Return Prediction in International Financial Market Indices | Published in [*Symmetry*](https://www.mdpi.com/2073-8994/17/9/1372) | [Code](https://github.com/taekyounglee1224/GCN_Spillover) |
 | 25.08 | Deciphering the Impact of COVID-19 on Korean Sector ETFs: Insights from an ARIMAX and Granger Causality | Published in [*Systems*](https://www.mdpi.com/2079-8954/13/8/678) | [Code](https://github.com/taekyounglee1224/Finance-Project_covid19_etf) |
 | 25.03 ~ 25.06 | Cluster-Driven Portfolio Optimization via Financial Statement Data | Under Review | [Code](https://github.com/susungpark/SW-Capstone-Design) |
