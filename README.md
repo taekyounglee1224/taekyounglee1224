@@ -47,8 +47,8 @@
 | 26.09 | LLM-driven Dynamic Risk Budgeting Strategy for Portfolio Investing | [*Applied Intelligence*](https://link.springer.com/article/10.1007/s10489-026-07501-w) | Published | Private |
 | 25.08 | Graph Neural Approaches for Data-Efficient Return Prediction in International Financial Market Indices | [*Symmetry*](https://www.mdpi.com/2073-8994/17/9/1372) | Published | [Code](https://github.com/taekyounglee1224/GCN_Spillover) |
 | 25.08 | Deciphering the Impact of COVID-19 on Korean Sector ETFs: Insights from an ARIMAX and Granger Causality | [*Systems*](https://www.mdpi.com/2079-8954/13/8/678) | Published | [Code](https://github.com/taekyounglee1224/Finance-Project_covid19_etf) |
-| 25.03 ~ 25.06 | Cluster-Driven Portfolio Optimization via Financial Statement Data | - | Under Review | [Code](https://github.com/susungpark/SW-Capstone-Design) |
-| 25.01 ~ 25.02 | Covariance Matrix Denoising using Stochastic Differentiation Methods | - | Submitted | [Code](https://github.com/taekyounglee1224/Covarince-Matrix-Denoising) |
+| 25.03 ~ | Cluster-Driven Portfolio Optimization via Financial Statement Data | - | Under Review | [Code](https://github.com/susungpark/SW-Capstone-Design) |
+| 25.01 ~ | Covariance Matrix Denoising using Stochastic Differentiation Methods | - | Submitted | [Code](https://github.com/taekyounglee1224/Covarince-Matrix-Denoising) |
 
 ### Projects 📘
 
