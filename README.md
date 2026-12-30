@@ -23,10 +23,10 @@
 
 | Topic | What I work on |
 | :-- | :-- |
-| 📈 **Portfolio Optimization** | End-to-end optimization under drawdown constraints via decision-focused learning |
-| 💹 **Quantitative Finance** | Covariance matrix denoising and clustering based on financial statement data |
-| 🤖 **AI in Finance** | Dynamic risk budgeting driven by large language models |
-| 🌐 **Financial Market Modeling** | Return prediction with graph neural networks, ARIMAX and Granger causality analysis |
+| 📈 **Portfolio Optimization** | Integrating prediction and optimization through decision-focused learning, with a focus on risk-aware allocation |
+| 💹 **Quantitative Finance** | Data-driven approaches to risk estimation, asset allocation, and systematic investment strategies |
+| 🤖 **AI in Finance** | Applying deep learning and large language models to investment decision-making |
+| 🌐 **Financial Market Modeling** | Modeling asset return dynamics and cross-market dependencies with time-series and graph-based methods |
 
 ### Skills 🛠️
 
