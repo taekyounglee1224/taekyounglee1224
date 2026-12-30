@@ -25,7 +25,7 @@
 | :-- | :-- |
 | 🎯 **Decision-Focused Learning** | Training prediction models end-to-end on decision quality through differentiable optimization |
 | 📈 **Portfolio Optimization** | Exploring diverse methodologies for portfolio construction, from classical optimization to learning-based approaches |
-| 🤖 **AI in Quantitative Finance** | Applying deep learning and large language models to risk estimation and asset allocation |
+| 🤖 **AI in Quantitative Finance** | Applying machine learning and deep learning to risk estimation and asset allocation |
 | 🌐 **Financial Market Modeling** | Modeling asset return dynamics and cross-market dependencies with time-series and graph-based methods |
 
 ### Skills 🛠️
