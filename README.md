@@ -15,13 +15,18 @@
 
 ### About Me 👋
 
-- **Name**: Taekyoung Lee
-- **M.S.** in Graduate School of Management of Technology, Korea University (26.03 ~ )
-- **B.S.** in Industrial Management Engineering & Software Convergence, Kyung Hee University (22.03 ~ 26.02)
+- 👤 **Name**: Taekyoung Lee
+- 🎓 **M.S.** in Graduate School of Management of Technology, Korea University (26.03 ~ )
+- 🏫 **B.S.** in Industrial Management Engineering & Software Convergence, Kyung Hee University (22.03 ~ 26.02)
 
 ### Research Interests 🔍
 
-Portfolio Optimization · Quantitative Finance · AI in Finance · Financial Market Modeling
+| Topic | What I work on |
+| :-- | :-- |
+| 📈 **Portfolio Optimization** | End-to-end optimization under drawdown constraints via decision-focused learning |
+| 💹 **Quantitative Finance** | Covariance matrix denoising and clustering based on financial statement data |
+| 🤖 **AI in Finance** | Dynamic risk budgeting driven by large language models |
+| 🌐 **Financial Market Modeling** | Return prediction with graph neural networks, ARIMAX and Granger causality analysis |
 
 ### Skills 🛠️
 
